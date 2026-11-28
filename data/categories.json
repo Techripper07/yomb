@@ -1,0 +1,9 @@
+{
+  "categories": [
+    { "nom": "Montres connectées", "icone": "montre" },
+    { "nom": "Motos électriques", "icone": "moto" },
+    { "nom": "Ordinateurs", "icone": "ordinateur" },
+    { "nom": "Téléphones", "icone": "telephone" },
+    { "nom": "Protéines", "icone": "proteine" }
+  ]
+}
