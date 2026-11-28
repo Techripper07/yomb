@@ -1,0 +1,52 @@
+# Configuration de l'espace admin (Pages CMS : https://app.pagescms.org)
+# Ce fichier crée les formulaires "Produits" et "Catégories".
+media:
+  input: images
+  output: images
+content:
+  - name: produits
+    label: Produits
+    type: file
+    path: data/produits.json
+    format: json
+    fields:
+      - name: produits
+        label: Liste des produits
+        type: object
+        list: true
+        fields:
+          - { name: nom, label: Nom du produit, type: string, required: true }
+          - { name: categorie, label: "Catégorie (écrire exactement le nom d'une catégorie)", type: string, required: true }
+          - { name: prix, label: Prix en FCFA, type: number, required: true }
+          - { name: ancien_prix, label: "Ancien prix en FCFA (pour afficher une promo, sinon 0)", type: number }
+          - { name: image, label: Photo, type: image }
+          - { name: description, label: Description, type: text }
+          - { name: disponible, label: En stock, type: boolean, default: true }
+          - { name: vedette, label: Mettre en avant sur l'accueil, type: boolean, default: false }
+  - name: categories
+    label: Catégories
+    type: file
+    path: data/categories.json
+    format: json
+    fields:
+      - name: categories
+        label: Liste des catégories
+        type: object
+        list: true
+        fields:
+          - { name: nom, label: Nom de la catégorie, type: string, required: true }
+          - name: icone
+            label: "Dessin utilisé quand un produit n'a pas de photo"
+            type: select
+            options:
+              values: [montre, moto, ordinateur, telephone, proteine, autre]
+            default: autre
+  - name: reglages
+    label: Réglages (numéros)
+    type: file
+    path: data/reglages.json
+    format: json
+    fields:
+      - { name: whatsapp, label: "Numéro WhatsApp pour les commandes (ex. 75 909 94 32)", type: string, required: true }
+      - { name: telephone, label: "Numéro de contact pour les appels (ex. 76 586 18 28)", type: string }
+      - { name: paiement, label: "Numéro Wave / Orange Money (laisser vide pour l'envoyer sur WhatsApp)", type: string }
