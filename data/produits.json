@@ -6,7 +6,7 @@
       "prix": 375000,
       "ancien_prix": 32000,
       "description": "Écran tactile, suivi du sommeil et des pas, notifications WhatsApp et appels. Autonomie 7 jours.",
-      "disponible": false,
+      "disponible": true,
       "vedette": true
     },
     {
