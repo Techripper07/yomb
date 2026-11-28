@@ -1,0 +1,12 @@
+{
+  "produits": [
+    {
+      "nom": "montre whoop",
+      "categorie": "Montres connectées",
+      "prix": 35000,
+      "image": "images/Montre connectée et bracelets élégants.png",
+      "disponible": true,
+      "vedette": true
+    }
+  ]
+}
