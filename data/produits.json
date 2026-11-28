@@ -1,0 +1,14 @@
+{
+  "produits": [
+    { "nom": "Montre connectée Sport S2", "categorie": "Montres connectées", "prix": 25000, "ancien_prix": 32000, "image": "", "description": "Écran tactile, suivi du sommeil et des pas, notifications WhatsApp et appels. Autonomie 7 jours.", "disponible": true, "vedette": true },
+    { "nom": "Montre connectée Classic Pro", "categorie": "Montres connectées", "prix": 45000, "ancien_prix": 0, "image": "", "description": "Bracelet cuir, écran AMOLED, appels Bluetooth, résistante à l'eau.", "disponible": true, "vedette": false },
+    { "nom": "Moto électrique City 1500W", "categorie": "Motos électriques", "prix": 850000, "ancien_prix": 950000, "image": "", "description": "Idéale pour la ville. Vitesse max 55 km/h, autonomie 70 km, recharge sur prise normale.", "disponible": true, "vedette": true },
+    { "nom": "Moto électrique Cargo 2000W", "categorie": "Motos électriques", "prix": 1150000, "ancien_prix": 0, "image": "", "description": "Robuste, avec porte-bagages renforcé. Autonomie 90 km. Parfaite pour la livraison.", "disponible": true, "vedette": false },
+    { "nom": "Ordinateur portable 14\" Core i5", "categorie": "Ordinateurs", "prix": 320000, "ancien_prix": 0, "image": "", "description": "8 Go de RAM, SSD 256 Go, Windows 11. Léger et rapide pour le travail et les études.", "disponible": true, "vedette": true },
+    { "nom": "Ordinateur portable 15\" Core i7", "categorie": "Ordinateurs", "prix": 480000, "ancien_prix": 520000, "image": "", "description": "16 Go de RAM, SSD 512 Go, grand écran Full HD.", "disponible": true, "vedette": false },
+    { "nom": "Smartphone A15 128 Go", "categorie": "Téléphones", "prix": 95000, "ancien_prix": 0, "image": "", "description": "Écran 6,5\", double SIM, batterie 5000 mAh, appareil photo 50 MP.", "disponible": true, "vedette": true },
+    { "nom": "Smartphone X Pro 256 Go", "categorie": "Téléphones", "prix": 210000, "ancien_prix": 235000, "image": "", "description": "Écran AMOLED 6,7\", charge rapide, 3 appareils photo.", "disponible": true, "vedette": false },
+    { "nom": "Whey protéine Vanille 2 kg", "categorie": "Protéines", "prix": 38000, "ancien_prix": 0, "image": "", "description": "24 g de protéines par dose, environ 66 doses. Goût vanille.", "disponible": true, "vedette": true },
+    { "nom": "Whey protéine Chocolat 1 kg", "categorie": "Protéines", "prix": 22000, "ancien_prix": 0, "image": "", "description": "Goût chocolat, se mélange facilement avec de l'eau ou du lait.", "disponible": false, "vedette": false }
+  ]
+}
