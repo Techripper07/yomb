@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Gérer ma boutique</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0F172A;--soft:#F5F6F8;--muted:#64748B;--blue:#2563EB;--line:#E5E7EB;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--navy);background:#fff;font:17px/1.55 Inter,system-ui,-apple-system,Roboto,sans-serif}
+main,.in{max-width:640px;margin:0 auto;padding:0 16px}
+header{background:var(--navy);color:#fff;padding:28px 0}
+h1{font-size:30px;line-height:1.15;margin:0 0 8px;letter-spacing:-.5px}
+header p{margin:0 0 18px;color:#CBD5E1}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:8px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none}
+h2{font-size:23px;margin:36px 0 10px;letter-spacing:-.3px}
+ol{padding-left:24px;margin:0}li{margin-bottom:10px}li::marker{font-weight:700;color:var(--blue)}
+.fiche{border:1px solid var(--line);border-radius:12px;background:var(--soft);padding:16px;margin:16px 0}
+.fiche>b{display:block;margin-bottom:10px}
+.fiche dl{margin:0;display:grid;gap:10px}
+.fiche dt{font-size:14px;font-weight:600}
+.fiche dd{margin:3px 0 0;background:#fff;border:1px solid #CBD5E1;border-radius:8px;padding:9px 12px;font-size:16px}
+.fiche small{display:block;color:var(--muted);font-size:14px;margin-top:3px}
+.note{border:1px solid #FED7AA;background:#FFF7ED;border-radius:10px;padding:14px 16px;margin:16px 0}
+details{border-bottom:1px solid var(--line)}summary{padding:14px 0;font-weight:600;cursor:pointer}details p{margin:0 0 14px;color:#475569}
+footer{padding:32px 0 40px;color:var(--muted);font-size:15px}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <h1>Gérer ma boutique depuis mon téléphone</h1>
+  <p>Ajoutez vos produits, changez les prix et le stock vous-même.</p>
+  <a class="btn" href="https://app.pagescms.org">Ouvrir mon espace</a>
+</div></header>
+<main>
+  <h2>La première fois</h2>
+  <ol>
+    <li>Ouvrez l'e-mail d'invitation de <b>Pages CMS</b> sur votre téléphone. Il est valable <b>24 heures</b>.</li>
+    <li>Appuyez sur le lien et connectez-vous avec <b>la même adresse e-mail</b>.</li>
+    <li>Votre boutique s'ouvre. Ajoutez la page à l'écran d'accueil du téléphone pour la retrouver vite.</li>
+  </ol>
+
+  <h2>Ajouter un produit</h2>
+  <ol>
+    <li>Ouvrez le menu, puis <b>Produits</b>.</li>
+    <li>Descendez en bas de la liste et ajoutez un élément.</li>
+    <li>Remplissez la fiche comme dans l'exemple ci-dessous.</li>
+    <li>Appuyez sur <b>Save</b> (enregistrer). Le site change en une minute environ.</li>
+  </ol>
+  <div class="fiche"><b>Exemple de fiche</b><dl>
+    <div><dt>Nom du produit</dt><dd>Montre connectée Sport</dd></div>
+    <div><dt>Catégorie</dt><dd>Montres connectées</dd><small>Une catégorie qui existe déjà dans le menu Catégories.</small></div>
+    <div><dt>Prix en FCFA</dt><dd>25000</dd><small>Seulement des chiffres, sans espace.</small></div>
+    <div><dt>Ancien prix</dt><dd>32000</dd><small>Pour une promo. Sinon, mettez 0.</small></div>
+    <div><dt>Photo principale</dt><dd>Upload, puis choisissez la photo</dd></div>
+    <div><dt>Caractéristiques</dt><dd>Autonomie : 7 jours</dd><small>Ajoutez une ligne par détail.</small></div>
+    <div><dt>Quantité en stock</dt><dd>12</dd><small>Laissez vide si vous ne voulez pas montrer le nombre.</small></div>
+  </dl></div>
+
+  <h2>Après une vente</h2>
+  <div class="note"><b>Le stock ne baisse pas tout seul.</b> Ouvrez le produit, changez « Quantité en stock », puis appuyez sur <b>Save</b>. À 0, le site affiche « Épuisé ».</div>
+
+  <h2>Questions fréquentes</h2>
+  <details><summary>Changer un prix ou une photo</summary><p>Menu Produits, appuyez sur le produit, modifiez, puis Save.</p></details>
+  <details><summary>Changer mon numéro WhatsApp ou Wave</summary><p>Menu Réglages (numéros), modifiez, puis Save.</p></details>
+  <details><summary>Ajouter une catégorie</summary><p>Menu Catégories, ajoutez un élément, écrivez son nom, puis Save.</p></details>
+  <details><summary>Le site n'a pas changé</summary><p>Vérifiez que vous avez appuyé sur Save, attendez deux minutes, puis rechargez la page du site.</p></details>
+  <details><summary>La photo est refusée</summary><p>Utilisez une photo JPG, PNG ou WEBP. Une capture d'écran de la photo marche aussi, et elle s'ouvre plus vite chez vos clients.</p></details>
+  <details><summary>L'invitation ne marche plus</summary><p>Elle a sans doute dépassé 24 heures. Demandez-en une nouvelle à la personne qui a créé votre site.</p></details>
+  <footer><a href="./" style="color:var(--blue)">Voir ma boutique</a></footer>
+</main>
+</body>
+</html>

@@ -3,6 +3,8 @@
 media:
   input: images
   output: images
+  rename: safe
+  extensions: [jpg, jpeg, png, webp]
 content:
   - name: produits
     label: Produits
@@ -13,15 +15,25 @@ content:
       - name: produits
         label: Liste des produits
         type: object
-        list: true
+        list:
+          collapsible: { collapsed: true, summary: "{index}. {nom}" }
         fields:
           - { name: nom, label: Nom du produit, type: string, required: true }
-          - { name: categorie, label: "Catégorie (écrire exactement le nom d'une catégorie)", type: string, required: true }
+          - { name: categorie, label: "Catégorie (le nom d'une catégorie existante)", type: string, required: true }
           - { name: prix, label: Prix en FCFA, type: number, required: true }
           - { name: ancien_prix, label: "Ancien prix en FCFA (pour afficher une promo, sinon 0)", type: number }
-          - { name: image, label: Photo, type: image }
+          - { name: image, label: Photo principale, type: image }
+          - { name: photos, label: "Autres photos (facultatif)", type: image, options: { multiple: { max: 8 } } }
           - { name: description, label: Description, type: text }
+          - name: caracteristiques
+            label: "Caractéristiques (ex. Autonomie : 7 jours)"
+            type: object
+            list: true
+            fields:
+              - { name: nom, label: "Nom (ex. Autonomie)", type: string }
+              - { name: valeur, label: "Valeur (ex. 7 jours)", type: string }
           - { name: disponible, label: En stock, type: boolean, default: true }
+          - { name: stock, label: "Quantité en stock (laisser vide pour ne pas l'afficher, 0 = épuisé)", type: number }
           - { name: vedette, label: Mettre en avant sur l'accueil, type: boolean, default: false }
   - name: categories
     label: Catégories
@@ -32,7 +44,8 @@ content:
       - name: categories
         label: Liste des catégories
         type: object
-        list: true
+        list:
+          collapsible: { collapsed: true, summary: "{index}. {nom}" }
         fields:
           - { name: nom, label: Nom de la catégorie, type: string, required: true }
           - name: icone
